@@ -43,7 +43,7 @@ adb shell cmd package set-home-activity <pacote/atividade do launcher original>
 Anote o launcher original antes de mudar. Em algumas TVs Google TV o comando pode não ter efeito; nesse caso a abertura automática ao ligar (passo 4) é a reserva.
 
 ## 6. Pareamento
-No Like: Supervisor > Painéis de TV > gerar código. Na TV, confira o endereço do Like, digite o código de 6 dígitos e escolha "Parear". O código expira; se der erro, gere outro.
+No Like: Ajustes > Gerais > Painéis de TV > Gerar código (só supervisor). Na TV, confira o endereço do Like, digite o código de 6 dígitos e escolha "Parear". O código expira; se der erro, gere outro.
 
 ## 7. Menu oculto
 O botão Voltar não sai do painel. Para abrir o menu (Recarregar, Parear de novo, Abrir configurações da TV), aperte a tecla MENU do controle ou segure o botão central (OK) por cerca de 2 segundos.
