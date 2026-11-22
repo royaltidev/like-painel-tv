@@ -1,5 +1,6 @@
 # Like Painel (Android TV)
-\nPainel para rodar na TV de forma independente.
+
+Painel para rodar na TV de forma independente.
 
 ## 1. O que é
 App simples para Android TV que mostra em tela cheia o painel `/tv` do sistema Like. A TV é pareada com um código de 6 dígitos gerado no Like e depois abre o painel sozinha, sem teclado nem mouse.
