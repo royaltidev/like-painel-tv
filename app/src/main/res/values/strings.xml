@@ -1,0 +1,21 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">Like Painel</string>
+    <string name="titulo_pareamento">Like Painel</string>
+    <string name="rotulo_endereco">Endereço do Like</string>
+    <string name="rotulo_codigo">Código de pareamento</string>
+    <string name="dica_codigo">6 dígitos</string>
+    <string name="botao_parear">Parear</string>
+    <string name="ajuda_pareamento">No Like: Supervisor &gt; Painéis de TV &gt; gerar código.</string>
+    <string name="status_conectando">Conectando ao Like…</string>
+    <string name="erro_codigo">Digite os 6 dígitos do código.</string>
+    <string name="erro_url_https">Endereço inválido. Use https:// seguido do endereço do Like.</string>
+    <string name="erro_url_debug">Endereço inválido. Use http:// ou https:// seguido do endereço do Like.</string>
+    <string name="erro_rede">Não foi possível falar com o Like. Confira o endereço e a internet.</string>
+    <string name="sem_conexao">Sem conexão com o Like. Tentando de novo…</string>
+    <string name="menu_titulo">Like Painel</string>
+    <string name="menu_recarregar">Recarregar</string>
+    <string name="menu_parear">Parear de novo</string>
+    <string name="menu_config_tv">Abrir configurações da TV</string>
+    <string name="menu_cancelar">Cancelar</string>
+</resources>

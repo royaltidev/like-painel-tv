@@ -1,0 +1,106 @@
+<?xml version="1.0" encoding="utf-8"?>
+<ScrollView xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:fillViewport="true">
+
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:gravity="center_horizontal"
+        android:orientation="vertical"
+        android:paddingStart="96dp"
+        android:paddingTop="32dp"
+        android:paddingEnd="96dp"
+        android:paddingBottom="32dp">
+
+        <TextView
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="@string/titulo_pareamento"
+            android:textColor="@color/texto"
+            android:textSize="36sp"
+            android:textStyle="bold" />
+
+        <TextView
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="24dp"
+            android:text="@string/rotulo_endereco"
+            android:textColor="@color/texto_suave"
+            android:textSize="22sp" />
+
+        <EditText
+            android:id="@+id/campoEndereco"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="8dp"
+            android:background="@drawable/bg_campo"
+            android:imeOptions="actionNext"
+            android:importantForAutofill="no"
+            android:inputType="textUri"
+            android:nextFocusDown="@+id/campoCodigo"
+            android:padding="16dp"
+            android:singleLine="true"
+            android:textColor="@color/texto"
+            android:textSize="26sp" />
+
+        <TextView
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="20dp"
+            android:text="@string/rotulo_codigo"
+            android:textColor="@color/texto_suave"
+            android:textSize="22sp" />
+
+        <EditText
+            android:id="@+id/campoCodigo"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="8dp"
+            android:background="@drawable/bg_campo"
+            android:hint="@string/dica_codigo"
+            android:imeOptions="actionDone"
+            android:importantForAutofill="no"
+            android:inputType="number"
+            android:maxLength="6"
+            android:nextFocusDown="@+id/botaoParear"
+            android:padding="16dp"
+            android:singleLine="true"
+            android:textColor="@color/texto"
+            android:textColorHint="#6F7FA3"
+            android:textSize="26sp" />
+
+        <Button
+            android:id="@+id/botaoParear"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="24dp"
+            android:background="@drawable/bg_botao"
+            android:padding="16dp"
+            android:text="@string/botao_parear"
+            android:textAllCaps="false"
+            android:textColor="@color/texto"
+            android:textSize="26sp"
+            android:textStyle="bold" />
+
+        <TextView
+            android:id="@+id/textoStatus"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="16dp"
+            android:gravity="center"
+            android:minHeight="32dp"
+            android:textColor="@color/texto"
+            android:textSize="22sp" />
+
+        <TextView
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="8dp"
+            android:gravity="center"
+            android:text="@string/ajuda_pareamento"
+            android:textColor="@color/texto_suave"
+            android:textSize="20sp" />
+    </LinearLayout>
+</ScrollView>

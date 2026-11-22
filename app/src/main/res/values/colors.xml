@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <color name="fundo">#0F1B33</color>
+    <color name="primaria">#2F6BFF</color>
+    <color name="texto">#FFFFFF</color>
+    <color name="texto_suave">#B8C4DE</color>
+    <color name="campo">#1B2A4A</color>
+    <color name="foco">#FFD33D</color>
+    <color name="erro">#FF8A80</color>
+    <color name="sobreposicao">#E6000000</color>
+</resources>
